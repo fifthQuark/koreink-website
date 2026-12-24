@@ -1,0 +1,123 @@
+:root {
+  --ink: #1a1a1a;
+  --paper: #fbfbf9;
+  --mid: #555555;
+  --faint: #777777;
+  --line: #e2e2e2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+.hero {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 72px 24px 48px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin: 0 0 20px;
+}
+
+h1 {
+  font-size: 52px;
+  font-weight: 400;
+  margin: 0 0 16px;
+  letter-spacing: 0.01em;
+}
+
+.tagline {
+  font-size: 19px;
+  color: var(--mid);
+  max-width: 640px;
+  margin: 0 auto 24px;
+}
+
+.links { font-family: "DejaVu Sans", "Segoe UI", sans-serif; font-size: 15px; }
+.links a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  margin: 0 10px;
+}
+.links a:hover { color: var(--mid); border-color: var(--mid); }
+
+main { max-width: 880px; margin: 0 auto; padding: 0 24px 48px; }
+
+h2 {
+  font-size: 28px;
+  font-weight: 400;
+  border-top: 1px solid var(--line);
+  padding-top: 40px;
+  margin: 40px 0 12px;
+}
+
+.note {
+  color: var(--faint);
+  font-size: 15px;
+  margin: 0 0 32px;
+}
+
+figure {
+  margin: 0 0 40px;
+  border: 1px solid var(--line);
+  background: #ffffff;
+}
+
+figure img { display: block; width: 100%; height: auto; }
+
+figcaption {
+  font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+  font-size: 13px;
+  color: var(--faint);
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+}
+
+.grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 8px 32px;
+}
+
+.grid h3 {
+  font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 16px 0 6px;
+}
+
+.grid p { margin: 0 0 12px; color: var(--mid); font-size: 15px; }
+.grid em { font-style: normal; border-bottom: 1px dotted var(--faint); }
+
+footer {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+  border-top: 1px solid var(--line);
+  font-family: "DejaVu Sans", "Segoe UI", sans-serif;
+  font-size: 13px;
+  color: var(--faint);
+}
+
+footer .fine { margin: 4px 0 0; }

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="DejaVu Sans, Segoe UI, sans-serif">
+  <rect width="800" height="560" fill="#fdfdfb"/>
+  <rect x="8" y="8" width="784" height="544" rx="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+
+  <!-- top bar -->
+  <polyline points="46,26 34,34 46,42" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="400" y="33" font-size="15" font-weight="bold" fill="#1a1a1a" text-anchor="middle">The Silent Valley</text>
+  <text x="400" y="52" font-size="12" fill="#777777" text-anchor="middle">Chapter 4 &#183; Nightfall</text>
+  <line x1="8" y1="64" x2="792" y2="64" stroke="#e2e2e2"/>
+
+  <!-- page -->
+  <g font-size="14" fill="#2a2a2a" font-family="Georgia, DejaVu Serif, serif">
+    <text x="64" y="126" font-size="46" font-weight="bold" font-family="Georgia, DejaVu Serif, serif">T</text>
+    <text x="104" y="108">he valley had no name on any map he owned. The ferry</text>
+    <text x="104" y="130">left twice a day, once in pale morning light and once in</text>
+    <text x="104" y="152">the blue hour after supper, and he had taken both.</text>
+
+    <text x="64" y="202">He kept the reader on the lowest front light. The page did not</text>
+    <text x="64" y="226">glow; it sat there like paper, patient and flat, and the words</text>
+    <text x="64" y="250">held still while the boat rocked under him. Once a minute the</text>
+    <text x="64" y="274">screen settled itself with a soft dark blink, the way old screens</text>
+    <text x="64" y="298">did, and he had come to like that small acknowledgment that</text>
+    <text x="64" y="322">the page was still there.</text>
+
+    <text x="64" y="370">A highlight sat under one line, a thin gray bar he had drawn</text>
+    <rect x="64" y="384" width="446" height="18" fill="#e8e8e8"/>
+    <text x="64" y="398">with his finger two nights before, and a note waited behind it.</text>
+
+    <text x="64" y="446">He turned the page with the button under his thumb and the</text>
+    <text x="64" y="470">next one rose to meet him, exactly where he had left it.</text>
+  </g>
+
+  <!-- footer -->
+  <line x1="8" y1="492" x2="792" y2="492" stroke="#e2e2e2"/>
+  <rect x="64" y="512" width="672" height="4" rx="2" fill="#e2e2e2"/>
+  <rect x="64" y="512" width="168" height="4" rx="2" fill="#1a1a1a"/>
+  <text x="400" y="540" font-size="12" fill="#777777" text-anchor="middle">128 / 512</text>
+  <text x="64" y="540" font-size="12" fill="#555555">&#8249; Prev</text>
+  <text x="736" y="540" font-size="12" fill="#555555" text-anchor="end">Next &#8250;</text>
+</svg>
