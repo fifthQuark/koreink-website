@@ -3,10 +3,10 @@
 A small static website for [Kore Ink](https://github.com/fifthQuark/koreink),
 a reading environment for e-ink: a Linux desktop for e-readers and e-ink tablets.
 
-Kore Ink is at milestone M0, so nothing runs on a device yet. The pictures on the
-site are concept mockups of the planned shell, drawn from the design documents in
-the main repository. Replace them with real screenshots (`scripts/shot.sh`) as the
-shell lands.
+Kore Ink's version 1 is complete and merged, tagged `v1-canary` until it has run on a
+real device. The pictures on the site are still concept mockups of the shell, drawn
+from the design documents in the main repository; replace them with real screenshots
+(`scripts/shot.sh`) when they exist.
 
 ## Structure
 

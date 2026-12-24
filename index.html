@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kore Ink - a reading environment for e-ink</title>
-<meta name="description" content="Kore Ink is a Linux desktop environment for e-readers and e-ink tablets: a Wayland compositor, a color-mapping library and a touch shell, written in Rust.">
+<meta name="description" content="Kore Ink is a Linux desktop environment for e-readers and e-ink tablets: a Wayland compositor, a color-mapping library and a touch shell, written in Rust. Version 1 is complete and tagged v1-canary.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="hero">
-  <p class="badge">Early development &middot; milestone M0</p>
+  <p class="badge">Version 1 &middot; merged and tagged v1-canary</p>
   <h1>Kore Ink</h1>
   <p class="tagline">A reading environment for e-ink: a Linux desktop for e-readers and
   e-ink tablets, for black-and-white and color panels. It is a Wayland compositor,
@@ -25,9 +25,10 @@
 
 <section class="shots">
   <h2>The interface, in concept</h2>
-  <p class="note">Kore Ink is at milestone M0: nothing runs on a device yet. The pictures
-  below are concept mockups of the planned shell, drawn from the design documents in the
-  main repository. They will be replaced by real screenshots as the shell lands.</p>
+  <p class="note">Version 1 is complete and merged, tagged <code>v1-canary</code> until it has run
+  on a real device: the first is a Boox Go Color 7 Gen 2 running Nura (postmarketOS). The pictures
+  below are concept mockups of the shell, drawn from the design documents, and will be replaced
+  by real screenshots.</p>
 
   <figure>
     <img src="assets/library.svg" alt="Concept mockup of the Books home page: continue reading list and recently added covers" width="800" height="560">
@@ -51,42 +52,44 @@
 </section>
 
 <section class="features">
-  <h2>Features</h2>
+  <h2>What version 1 does</h2>
   <ul class="grid">
     <li>
       <h3>Built for e-ink</h3>
-      <p>Every pixel goes through <em>inkmap</em>, a color-mapping library that turns any
-      picture into what a black-and-white or limited-range color panel can actually show,
-      with per-panel profiles and one stage that owns dithering.</p>
+      <p>A Wayland compositor that maps every frame to the panel, black-and-white or
+      color, through the <em>inkmap</em> library, with refresh modes, cleaning,
+      rotation and a simulator for working without the device.</p>
     </li>
     <li>
-      <h3>A Wayland compositor</h3>
-      <p>A real Linux desktop, not a locked appliance. GTK and Qt apps open full-screen,
-      and a shadow buffer commits only the areas that changed, so the screen stays calm
-      and the battery lasts.</p>
+      <h3>Reading</h3>
+      <p>The built-in reader, Kore Ink Reader, with KOReader alongside it for PDF and
+      comics when it is installed, and a default-reader setting. StarDict dictionaries
+      from a file, or FreeDict ones downloaded by language.</p>
     </li>
     <li>
-      <h3>A touch-first shell</h3>
-      <p>Library views, collections, quick settings and a home built around books, with
-      no animations at all: nothing fades, slides or blinks. Front light, dark mode and
-      sleep screens are built in.</p>
+      <h3>Books</h3>
+      <p>Two home pages, Book List and Current Book, a Library with five views, sort
+      and filter, collections, book status and removing with 30 days to undo. Books
+      come from OPDS catalogs, with search and sign-in, or from folders.</p>
     </li>
     <li>
-      <h3>Buttons and gestures</h3>
-      <p>Page turn buttons work in every rotation and can be remapped. Gestures are
-      configurable, an on-screen keyboard covers typing, and a stylus works with palm
-      rejection.</p>
+      <h3>Buttons, keys and languages</h3>
+      <p>Page turn buttons and the on-screen keyboard, configured in Settings. English
+      and Hebrew are complete, with the whole layout mirrored for right-to-left.</p>
     </li>
     <li>
-      <h3>Reading, your way</h3>
-      <p>A built-in reader with highlights, notes, dictionaries and OPDS, with KOReader
-      as a full-featured fallback. Reading positions and notes are saved in a format
-      that outlives the app.</p>
+      <h3>Comfort and care</h3>
+      <p>Wi-Fi, fonts and bold, size of everything, dark mode, front light and warmth,
+      sleep, cover and low battery, language, storage, plus a licenses and credits
+      page. First start walks through language, Wi-Fi, catalogs and reading comfort,
+      each step skippable.</p>
     </li>
     <li>
-      <h3>Portable by design</h3>
-      <p>One Rust codebase, built and tested on Debian and Alpine for x86_64 and ARM.
-      No systemd, no glibc lock-in, and no vendor hacks inside the desktop.</p>
+      <h3>Installing</h3>
+      <p>Ships as .deb and .apk packages for an existing Debian or Alpine system:
+      koreink, koreink-shell and, for devices that run epdd, koreink-adapter-epdd. A
+      login manager lists a Kore Ink session, or run koreink-session from a text
+      console.</p>
     </li>
   </ul>
 </section>
