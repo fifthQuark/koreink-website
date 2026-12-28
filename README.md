@@ -1,34 +1,29 @@
 # koreink-website
 
-A small static website for [Kore Ink](https://github.com/fifthQuark/koreink),
-a reading environment for e-ink: a Linux desktop for e-readers and e-ink tablets.
+The files behind koreink.org for [Kore Ink](https://github.com/fifthQuark/koreink), a reading
+environment for e-ink: a Linux desktop for e-readers and e-ink tablets.
 
-Kore Ink's version 1 is complete and merged, tagged `v1-canary` until it has run on a
-real device. The pictures on the site are still concept mockups of the shell, drawn
-from the design documents in the main repository; replace them with real screenshots
-(`scripts/shot.sh`) when they exist.
+For now koreink.org is only a file host, with no pages of its own: the install script, the
+package repositories and the update files.
 
-## Structure
+## What is here
 
-    index.html      the page
-    install.html    how to install, with the script and by hand
     install.sh      the install script: adds the Alpine or Debian repository and installs Kore Ink
-    styles.css      styles
-    assets/         SVG mockups: library, reader, settings, inkmap
     CNAME           koreink.org, for GitHub Pages
 
-No JavaScript. Plain HTML and CSS, and one POSIX shell script.
+`install.sh` is a template: it holds `@SITE_URL@`, `@APK_KEY_NAME@`, `@APK_KEY_SHA256@`,
+`@DEB_KEY_SHA256@`, `@ALPINE_RELEASE@` and `@DEB_SUITE@`, which are filled in when the site
+is built, because the keys' checksums are known only then. An unfilled copy refuses to run.
 
-`install.sh`, `install.html` and `index.html` are templates: they hold `@SITE_URL@`,
-`@APK_KEY_NAME@`, `@APK_KEY_SHA256@`, `@DEB_KEY_SHA256@`, `@ALPINE_RELEASE@` and
-`@DEB_SUITE@`, which are filled in when the site is built, because the keys' checksums
-are known only then. An unfilled `install.sh` refuses to run.
+Once published, it is used as:
+
+    curl -fsSL https://koreink.org/install.sh | sh
 
 ## Building and publishing
 
 koreink.org is built by the **Release** workflow of the koreink repository
-(`scripts/release/site.sh`, D90 in its `docs/00-decisions.md`). It copies this
-repository, fills in the templates, and adds what the site serves beside the pages:
+(`scripts/release/site.sh`, D90 in its `docs/00-decisions.md`). It copies this repository,
+fills in `install.sh`, and adds the files the site serves:
 
     alpine/v3.24/<arch>/     the Alpine repository (signed APKINDEX.tar.gz and .apk files)
     debian/                  the apt repository (dists/forky/InRelease, pool/main/*.deb)
@@ -36,6 +31,7 @@ repository, fills in the templates, and adds what the site serves beside the pag
     koreink.gpg              the apt repository's key
     updates/index.toml       the signed list of updates that Settings > About reads, beside
     updates/*.zip            Kore Ink's and Kore Ink Reader's update files
+    index.html               a plain list of every file, since GitHub Pages lists no folders
 
 With **publish** ticked, the workflow replaces this repository's `pages` branch with the
 built site, as one commit, so old releases' packages do not pile up in the history; `main`
