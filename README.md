@@ -29,7 +29,7 @@ fills in `install.sh`, and adds the files the site serves:
     debian/                  the apt repository (dists/forky/InRelease, pool/main/*.deb)
     <key>.rsa.pub            the RSA key for the Alpine repository and the updates
     koreink.gpg              the apt repository's key
-    updates/index.toml       the signed list of updates that Settings > About reads, beside
+    updates/index.toml       the signed list of updates that Settings > Update Kore Ink reads, beside
     updates/*.zip            Kore Ink's and Kore Ink Reader's update files
     index.html               a plain list of every file, since GitHub Pages lists no folders
 
