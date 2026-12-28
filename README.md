@@ -11,7 +11,7 @@ package repositories and the update files.
     install.sh      the install script: adds the Alpine or Debian repository and installs Kore Ink
     CNAME           koreink.org, for GitHub Pages
 
-`install.sh` is a template: it holds `@SITE_URL@`, `@APK_KEY_NAME@`, `@APK_KEY_SHA256@`,
+`install.sh` is a template: it holds `@SITE_URL@`, `@NORMAL_URL@`, `@APK_KEY_NAME@`, `@APK_KEY_SHA256@`,
 `@DEB_KEY_SHA256@`, `@ALPINE_RELEASE@` and `@DEB_SUITE@`, which are filled in when the site
 is built, because the keys' checksums are known only then. An unfilled copy refuses to run.
 
@@ -33,8 +33,13 @@ fills in `install.sh`, and adds the files the site serves:
     updates/*.zip            Kore Ink's and Kore Ink Reader's update files
     index.html               a plain list of every file, since GitHub Pages lists no folders
 
+koreink.org has two update channels (D97). The normal one is the site's top; the testing one,
+built with the workflow's **channel** set to `testing`, is a second copy of the same layout under
+`testing/`, with its own `install.sh` (`curl -fsSL https://koreink.org/testing/install.sh | sh`)
+that adds the testing repository and the normal one, so the newest of both is installed.
+
 With **publish** ticked, the workflow replaces this repository's `pages` branch with the
-built site, as one commit, so old releases' packages do not pile up in the history; `main`
+built site, keeping the other channel's files (koreink's `scripts/release/pages.sh`), as one commit, so old releases' packages do not pile up in the history; `main`
 keeps the sources. To serve it, make this repository public and set Settings > Pages to
 deploy from the `pages` branch root, with `koreink.org` as the custom domain. The workflow
 needs the `WEBSITE_TOKEN` secret in the koreink repository: a token that can push here.

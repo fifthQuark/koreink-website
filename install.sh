@@ -12,12 +12,18 @@
 #   --no-reader leave out Kore Ink Reader
 #   --repo-only add the repository and its key, install nothing
 #
+# The copy at @SITE_URL@ may be the testing channel's (D97): then it adds the normal repository as
+# well as the testing one, so that the package manager installs the newest of both, as Settings >
+# About > Update Channel > Testing does.
+#
 # In the koreink-website repository this file is a template: koreink's Release workflow
 # (scripts/release/site.sh) writes the site's address and the keys' checksums over the @NAME@
 # words when it builds koreink.org.
 set -eu
 
 SITE=@SITE_URL@
+# The normal channel's address: the same as SITE, except in the testing channel's copy.
+NORMAL_SITE=@NORMAL_URL@
 ALPINE_RELEASE=@ALPINE_RELEASE@
 # The RSA key that signs the Alpine packages and the updates Settings installs (D90).
 APK_KEY=@APK_KEY_NAME@
@@ -52,6 +58,14 @@ main() {
         http://* | https://*) ;;
         *) fail "this copy of the script has not been filled in; use the one on koreink.org." ;;
     esac
+    # A site built before there were channels leaves NORMAL_SITE unfilled: one repository.
+    case $NORMAL_SITE in
+        http://* | https://*) ;;
+        *) NORMAL_SITE=$SITE ;;
+    esac
+    # The repositories to add, the testing one first when this is the testing channel's copy.
+    sites=$SITE
+    [ "$NORMAL_SITE" = "$SITE" ] || sites="$SITE $NORMAL_SITE"
 
     # Root, or the first of doas and sudo.
     if [ "$(id -u)" = 0 ]; then
@@ -116,11 +130,13 @@ main() {
                 say "Note: these packages are built for Alpine $ALPINE_RELEASE, and this is $have."
             fi
             key "$APK_KEY" "/etc/apk/keys/$APK_KEY" "$APK_KEY_SHA256"
-            repo=$SITE/alpine/$ALPINE_RELEASE
-            if ! grep -qxF "$repo" /etc/apk/repositories; then
-                printf '%s\n' "$repo" | root tee -a /etc/apk/repositories >/dev/null
-                say "Added $repo to /etc/apk/repositories."
-            fi
+            for s in $sites; do
+                repo=$s/alpine/$ALPINE_RELEASE
+                if ! grep -qxF "$repo" /etc/apk/repositories; then
+                    printf '%s\n' "$repo" | root tee -a /etc/apk/repositories >/dev/null
+                    say "Added $repo to /etc/apk/repositories."
+                fi
+            done
             root apk update >/dev/null || fail "apk could not read the repositories."
             [ -n "$install" ] || exit 0
             has() { apk search -qe "$1" | grep -qx "$1"; }
@@ -132,14 +148,16 @@ main() {
             key koreink.gpg /usr/share/keyrings/koreink.gpg "$DEB_KEY_SHA256"
             # Settings > About checks the site's updates with the RSA key (on Alpine, apk's keys).
             key "$APK_KEY" "/etc/koreink/update-keys/$APK_KEY" "$APK_KEY_SHA256"
+            uris=
+            for s in $sites; do uris="${uris:+$uris }$s/debian"; done
             printf '%s\n' \
                 "Types: deb" \
-                "URIs: $SITE/debian" \
+                "URIs: $uris" \
                 "Suites: $DEB_SUITE" \
                 "Components: main" \
                 "Signed-By: /usr/share/keyrings/koreink.gpg" > "$tmp/koreink.sources"
             root install -D -m 644 "$tmp/koreink.sources" /etc/apt/sources.list.d/koreink.sources
-            say "Added $SITE/debian ($DEB_SUITE) to /etc/apt/sources.list.d/koreink.sources."
+            say "Added $uris ($DEB_SUITE) to /etc/apt/sources.list.d/koreink.sources."
             root apt-get update >/dev/null || fail "apt could not read the repositories."
             [ -n "$install" ] || exit 0
             has() { apt-cache show "$1" >/dev/null 2>&1; }
