@@ -38,3 +38,13 @@ built site, as one commit, so old releases' packages do not pile up in the histo
 keeps the sources. To serve it, make this repository public and set Settings > Pages to
 deploy from the `pages` branch root, with `koreink.org` as the custom domain. The workflow
 needs the `WEBSITE_TOKEN` secret in the koreink repository: a token that can push here.
+
+## License
+
+Licensed under either of
+
+- Apache License, Version 2.0 (`LICENSE-APACHE` or <https://www.apache.org/licenses/LICENSE-2.0>)
+- MIT license (`LICENSE-MIT` or <https://opensource.org/licenses/MIT>)
+
+at your option, as Kore Ink is. The license does not cover the name. "Kore Ink" stays with the project;
+forks should use another name.
