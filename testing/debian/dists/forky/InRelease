@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: forky
+Components: main
+Date: Sat, 02 Jan 2027 16:13:38 +0000
+Label: Kore Ink
+Origin: Kore Ink
+Suite: forky
+MD5Sum:
+ bf423cda3e7125132f2b7f3b0921ed96              144 Release
+ 31da81c2b2abacd19f1b3e0fde7e0488             5024 main/binary-amd64/Packages
+ 65721f7a910a22262c8b3ea26faa9a5b             2140 main/binary-amd64/Packages.gz
+ 2ff39d0a3425f1d5dbe89dcbe7a91e54             5024 main/binary-arm64/Packages
+ dffec73e4da62f0c9d3d3c113d73e7ad             2138 main/binary-arm64/Packages.gz
+SHA1:
+ 5723137d245b68a97f2d0dfd7804928f77d4d555              144 Release
+ f867254050aa46842c85d5355d275880a4b59fda             5024 main/binary-amd64/Packages
+ 3d16980164c8b02ceaa50b93b8d248c501ea6f90             2140 main/binary-amd64/Packages.gz
+ 5985ebf7f894a57eaf6967facd1639740c71e695             5024 main/binary-arm64/Packages
+ 0e828fee911b28cb98648d59d8fff2a0e36b2f14             2138 main/binary-arm64/Packages.gz
+SHA256:
+ e95d3d104826ee97105a4e3027ddf06c6e824db9380acd1951cb1081d83ec99b              144 Release
+ fa9b7460ab324f8e726e89d31da336d3e7f1c533ea9e87aeb0a8f37d0cfeba25             5024 main/binary-amd64/Packages
+ 0cb0e40dd6ada370e2216c7eda99dd18d1f08356fe38d1d3ca9debe11c657e5f             2140 main/binary-amd64/Packages.gz
+ acb7b57514983f56ae1ab2bb3fe0198db8ff300ec1b8b118cf7f2cffd8a0bf5f             5024 main/binary-arm64/Packages
+ 9db6e9a681a5b29f92a0e45e148adf6396e6e43f00fa0a12fcb24bcbff952d61             2138 main/binary-arm64/Packages.gz
+SHA512:
+ 6c8460b31d2088cd9cbf3058055f150323e1a21b42b37692a9579a3b9d6bb55e9abf8ca8e8a4ea499cfc1e8711c2f5f9aa92823085aac4bc8f81c384a94204bb              144 Release
+ 39f8876db10eec122ac1b7811993606fa7fe568da5cca5d6ee8c1a27114cce03a4916cd5425a279220244d8649bcb4eb76e101c5e3a12ccb313e240933cabaf1             5024 main/binary-amd64/Packages
+ 3a01a77104379cf2c6bead0421c4ffb9f5574ec292b4b9ff8ae243fe6ba57a033ed462a50c86d2e18e94c095891fe4ada1ccd8b2e3b605e0524263c92f33e480             2140 main/binary-amd64/Packages.gz
+ ec9e3ead84cbb019baed534cf050999486b4b5f743ada8f3ec88fa60365d66944fb9bdc723929d2fb28569fb4b57d3f199e9ecab81c8681a675b460a1b7ada6e             5024 main/binary-arm64/Packages
+ d6c97d59a24b89c30c822d5e3cd3d3b4ef121f3486182a1ac3911cea28fb8e9f4bf15ba88915249f0c59ff187082fada28c619713d37de04bed2f63d2bf7457d             2138 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEiHk92xAwJ4wcHg/x6Q/84AMoYjIFAms5IjIACgkQ6Q/84AMo
+YjLaxBAApymAOGoF0wbqx8crYnc8oAhuXYSl5++xXvIx38gZVIrEfH0wqMMbRcq/
+YGey4tQPKRZ8aG9sPRKyBtJMW/Uz0hTEcjs5FdsOHnuy68wvfE+C7o7L+cdCV3s8
+AjGXc0mUd47dosJYO6t1oNoi9MLlIAbSmPHhX43oyBUO82NyjxynW8HW66meOzDI
+PBfrWgDh8hFXqHseDFn0mYr671WXuU8jHpZn3rc1SzIbhknUlHqA2ijppGTvjUuq
+VkaFyBDm9O0bZPzMLisdv7QXCNDAncRh1qCpCMrOUfbtGqgI+NGnGOg1sdqIhxyr
+j7jzPXWNTdT/9Ynl/PPSD1LyRSVtrqodpbE/CGEFtM/op8PGR883RWarxo7f9dp9
+yT6dgzUD9YVfWQkElfM8bxNRWmglnyqJTyUw2KuUzCQ/y2/VM9jWhVg/adym/7k1
+a3OxXohXjkgj3bASxHVqv7iWvAs1u16dJYPT9qAIeFBbeoX3OKuIt8MCHqHFEAla
+vViqiiFoHONNp6w3bM4VpfWeB4AQWQ3CxZ+XCs7YkRSr7aY3aVikvWNX4UuIjrKt
+tQCLMSxR/Vx5dSiaj7c4t7XtwKBkaXbJCHqOR4PPdE5eECdIqABz6133BR8idHAo
+fVC6pTIGtmKw3nbpu2zePfGp9+kX7CnMA3wlf0MZuyAw6et/A44=
+=mLc2
+-----END PGP SIGNATURE-----

@@ -1,0 +1,73 @@
+format = 1
+
+[[update]]
+name = "koreink"
+version = "0.1.0+r22"
+packages = "deb"
+arch = "amd64"
+file = "koreink-update-0.1.0+r22-amd64.zip"
+size = 4108667
+sha256 = "db7d72508b7361f348080bea513733518dc00398fff3543f315d1b60485f5205"
+
+[[update]]
+name = "koreink"
+version = "0.1.0+r22"
+packages = "deb"
+arch = "arm64"
+file = "koreink-update-0.1.0+r22-arm64.zip"
+size = 3604325
+sha256 = "7f9b2b5fd48a50dbaf94b8c2e220a8d0ad0448840e00f25095ae578c687cd1a1"
+
+[[update]]
+name = "koreink"
+version = "0.1.0-r22"
+packages = "apk"
+arch = "aarch64"
+file = "koreink-update-0.1.0-r22-aarch64.zip"
+size = 4113130
+sha256 = "61fd270b6d1317250018b3c59f7bbd5486cb09a7ec9d2e18b89732f47dcd687e"
+
+[[update]]
+name = "koreink"
+version = "0.1.0-r22"
+packages = "apk"
+arch = "x86_64"
+file = "koreink-update-0.1.0-r22-x86_64.zip"
+size = 4307497
+sha256 = "2adc5971f84bf61db4ab58c2c95f6060147d9011c5e7359c1968c81c0cc02c06"
+
+[[update]]
+name = "koreink-reader"
+version = "0.1.0+r4"
+packages = "deb"
+arch = "amd64"
+file = "koreink-update-reader-0.1.0+r4-amd64.zip"
+size = 1892556
+sha256 = "c9aa0622c7432ce70e8130fb7bce373369094551e76f322225352e24eaf59d69"
+
+[[update]]
+name = "koreink-reader"
+version = "0.1.0+r4"
+packages = "deb"
+arch = "arm64"
+file = "koreink-update-reader-0.1.0+r4-arm64.zip"
+size = 1628857
+sha256 = "f9ba2e65c74c8bf94e9541bb144a602ee03b72c0fd1a0ee98b05c7747fb672d3"
+
+[[update]]
+name = "koreink-reader"
+version = "0.1.0-r4"
+packages = "apk"
+arch = "aarch64"
+file = "koreink-update-reader-0.1.0-r4-aarch64.zip"
+size = 1473934
+sha256 = "8e7573d8719ccad02c188f6dd6b4fc5aae5778af0d6943defcba0f376820aee0"
+
+[[update]]
+name = "koreink-reader"
+version = "0.1.0-r4"
+packages = "apk"
+arch = "x86_64"
+file = "koreink-update-reader-0.1.0-r4-x86_64.zip"
+size = 1509662
+sha256 = "f7ea2ab745b3bb479a72f9881352073a13d212c76956b3ae3df10acbaacb8041"
